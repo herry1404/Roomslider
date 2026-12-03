@@ -1,6 +1,6 @@
 const CAFE_MENUS = [
   { id: "biryanikendra", name: "Biryani Kendra", location: "Sapna Sangeeta" },
-  { id: "htlcafe", name: "HTL Cafe", location: "Indrapuri" },
+  { id: "htlcafe", name: "HTL CAFE", location: "Indrapuri" },
   { id: "wowpav", name: "Wow Pav", location: "Bhawarkua" },
   { id: "waffleo", name: "Waffleo", location: "Bhawarkua" },
   { id: "yuvanamritulya", name: "Shri Yuvan Amrittulya", location: "Vishnupuri" },
@@ -36,6 +36,21 @@ const itemRecord = (cafe, name, category, price) => ({
   menuUrl: `https://www.roomslider.in/cafe/${normalize(cafe.location).replace(/\s+/g, "")}/${cafe.id === "htlcafe" ? "htl-cafe" : cafe.id}`,
 });
 
+const extractMenuPrice = (row) => {
+  const priceMatch = row.match(/<span\b[^>]*class=["'][^"']*\bp\b[^"']*["'][^>]*>([\s\S]*?)<\/span>\s*<\/li>/i);
+  const priceText = stripTags(priceMatch ? priceMatch[1] : row);
+  const slashPrices = [...priceText.matchAll(/(?:₹\s*)?(\d+(?:,\d+)*(?:\.\d+)?)\/-/g)]
+    .map((match) => `₹${match[1]}`);
+
+  if (slashPrices.length > 1) return slashPrices.join(" / ");
+  if (slashPrices.length === 1) {
+    if (/^\s*-\s*\//.test(priceText)) return `- / ${slashPrices[0]}`;
+    return slashPrices[0];
+  }
+
+  return (stripTags(row).match(/₹\s*[\d,]+(?:\.\d+)?/g) || []).join(" / ");
+};
+
 const parseHtmlMenu = (html, cafe) => {
   const items = [];
   const sections = html.match(/<section\b[^>]*>[\s\S]*?<\/section>/gi) || [];
@@ -48,7 +63,7 @@ const parseHtmlMenu = (html, cafe) => {
       const nameMatch = row.match(/<(?:span|strong)\b[^>]*class=["'][^"']*\b(?:n|name)\b[^"']*["'][^>]*>([\s\S]*?)<\/(?:span|strong)>/i);
       const name = nameMatch ? stripTags(nameMatch[1]) : "";
       if (!name) continue;
-      const price = (stripTags(row).match(/₹\s*[\d,]+(?:\.\d+)?/g) || []).join(" / ");
+      const price = extractMenuPrice(row);
       items.push(itemRecord(cafe, name, category, price));
     }
   }
@@ -63,7 +78,7 @@ const parseHtmlMenu = (html, cafe) => {
         const nameMatch = row.match(/<span\b[^>]*class=["'][^"']*\bname\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/i);
         if (!nameMatch) continue;
         const name = stripTags(nameMatch[1]);
-        const price = (stripTags(row).match(/₹\s*[\d,]+(?:\.\d+)?/g) || []).join(" / ");
+        const price = extractMenuPrice(row);
         items.push(itemRecord(cafe, name, category, price));
       }
     }

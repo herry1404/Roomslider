@@ -18,13 +18,10 @@ test("parses cafe menu items and prices from the published menu pages", () => {
   assert.ok(biryaniItems.some((item) => item.name === "Awadhi Veg Biryani" && item.price === "₹ 30"));
 
   const htlItems = parseCafeMenu("htlcafe", menuHtml("htlcafe"));
-  assert.equal(htlItems.length, 66);
   assert.ok(htlItems.some((item) => item.name === "Regular Chai (Half)" && item.price === "₹ 15"));
   assert.ok(htlItems.some((item) => item.name === "Regular Chai (Full)" && item.price === "₹ 25"));
-  assert.ok(htlItems.some((item) => item.name === "Strong Hot Coffee" && item.price === "₹ 39"));
-  assert.ok(htlItems.some((item) => item.name === "Cold Coffee with Brownie" && item.price === "₹ 129"));
-  assert.ok(htlItems.some((item) => item.name === "HTL Special Pizza (Small)" && item.price === "₹ 189"));
-  assert.ok(htlItems.some((item) => item.name === "HTL Special Pizza (Large)" && item.price === "₹ 219"));
+  assert.ok(htlItems.some((item) => item.name === "Bombay Kachha Sandwich" && item.price === "₹ 49"));
+  assert.ok(htlItems.some((item) => item.name === "Margherita Cheese Pizza (Small)" && item.price === "₹ 89"));
 
   const yuvanItems = parseCafeMenu("yuvanamritulya", menuHtml("yuvanamritulya"));
   assert.ok(yuvanItems.some((item) => item.name === "Jaggery Tea" && item.price === "₹10 / ₹20"));

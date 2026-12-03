@@ -48,6 +48,7 @@ const bloodRequestRoutes = require("./routes/bloodRequest.routes");
 const telegramWebhookRoutes = require("./routes/telegramWebhook.routes");
 const adRoutes = require("./routes/ad.routes");
 const cafeMenuSearchRoutes = require("./routes/cafeMenuSearch.routes");
+const cafeMenuRoutes = require("./routes/cafeMenu.routes");
 const analyticsRoutes = require("./routes/analytics.routes");
 const trackRoutes = require("./routes/track.routes");
 const rewardsRoutes = require("./routes/rewards.routes");
@@ -233,6 +234,7 @@ app.use(
 app.use("/api/ads", adRoutes);
 app.use("/api/promo-listings", adRoutes);
 app.use("/api/cafe-menu-search", cafeMenuSearchRoutes);
+app.use("/api/cafe-menus", cafeMenuRoutes);
 app.use("/api/analytics", analyticsRoutes);
 app.use("/api/track", trackRoutes);
 app.use("/api/rewards", rewardsRoutes);

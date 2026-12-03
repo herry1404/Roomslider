@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#3b2416">
 <link rel="stylesheet" href="/cafe-ads.css">
 <title>HTL Cafe – Menu | Indrapuri</title>
-<meta name="description" content="HTL Cafe, Indrapuri – chai, tea, coffee, shakes and pizza menu with prices.">
+<meta name="description" content="HTL Cafe, Indrapuri – sandwiches, Maggi, appe, pasta, fries, corn, chat, chai, coffee and pizza menu with prices.">
 <style>
 :root{--dark:#3b2416;--accent:#8a4b22;--green:#16a34a;--cream:#e4d6c6;--ink:#241710;--card:#fffaf4;--line:rgba(59,36,22,.18)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -97,11 +97,61 @@ footer .fine{margin-top:12px;font-size:.8rem;opacity:.7}
 </section>
 <nav class="bar" aria-label="Menu">
   <input id="q" type="search" placeholder="Search menu… (jaise: chai, pizza)" aria-label="Search menu" autocomplete="off">
-  <div class="chips" id="chips"><a class="chip" href="#c-chai" data-id="c-chai">CHAI / TEA</a><a class="chip" href="#c-hot-coffee" data-id="c-hot-coffee">HOT COFFEE</a><a class="chip" href="#c-cold-coffee" data-id="c-cold-coffee">COLD COFFEE</a><a class="chip" href="#c-shakes" data-id="c-shakes">SHAKES</a><a class="chip" href="#c-cheese-pizza" data-id="c-cheese-pizza">CHEESE PIZZA</a><a class="chip" href="#c-veg-pizza" data-id="c-veg-pizza">VEG PIZZA</a><a class="chip" href="#c-paneer-pizza" data-id="c-paneer-pizza">PANEER PIZZA</a><a class="chip" href="#c-htl-special" data-id="c-htl-special">HTL SPECIAL</a></div>
+  <div class="chips" id="chips"><a class="chip" href="#c-sandwich" data-id="c-sandwich">Sandwich</a><a class="chip" href="#c-maggi" data-id="c-maggi">Maggi</a><a class="chip" href="#c-appe" data-id="c-appe">Appe</a><a class="chip" href="#c-pasta" data-id="c-pasta">Pasta</a><a class="chip" href="#c-fries" data-id="c-fries">Fries</a><a class="chip" href="#c-corn" data-id="c-corn">Corn</a><a class="chip" href="#c-chat-special" data-id="c-chat-special">Chat Special</a><a class="chip" href="#c-chai" data-id="c-chai">CHAI / TEA</a><a class="chip" href="#c-hot-coffee" data-id="c-hot-coffee">HOT COFFEE</a><a class="chip" href="#c-cold-coffee" data-id="c-cold-coffee">COLD COFFEE</a><a class="chip" href="#c-shakes" data-id="c-shakes">SHAKES</a><a class="chip" href="#c-cheese-pizza" data-id="c-cheese-pizza">CHEESE PIZZA</a><a class="chip" href="#c-veg-pizza" data-id="c-veg-pizza">VEG PIZZA</a><a class="chip" href="#c-paneer-pizza" data-id="c-paneer-pizza">PANEER PIZZA</a><a class="chip" href="#c-htl-special" data-id="c-htl-special">HTL SPECIAL</a></div>
 </nav>
 <main>
   <p class="menu-total-help">Items ke saamne <b>Add</b> dabakar apna total calculate karein.</p>
   <div class="grid" id="grid">
+    <section class="cat" id="c-sandwich" data-t="sandwich sandwiches"><header><span class="em" aria-hidden="true">🥪</span><div><h2>Sandwich</h2></div></header><ul>
+      <li class="it" data-n="bombay kachha sandwich"><span class="n">Bombay Kachha Sandwich</span><span class="d"></span><span class="p"><small>₹</small>49</span></li>
+      <li class="it" data-n="masala sandwich"><span class="n">Masala Sandwich</span><span class="d"></span><span class="p"><small>₹</small>69</span></li>
+      <li class="it" data-n="masala cheese sandwich"><span class="n">Masala Cheese Sandwich</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+      <li class="it" data-n="vegetable cheese sandwich 79"><span class="n">Vegetable Cheese Sandwich</span><span class="d"></span><span class="p"><small>₹</small>79</span></li>
+      <li class="it" data-n="vegetable cheese sandwich 99"><span class="n">Vegetable Cheese Sandwich</span><span class="d"></span><span class="p"><small>₹</small>99</span></li>
+      <li class="it" data-n="indori sandwich"><span class="n">Indori Sandwich</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+      <li class="it" data-n="cheese chutney sandwich"><span class="n">Cheese Chutney Sandwich</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+      <li class="it" data-n="corn cheese sandwich"><span class="n">Corn Cheese Sandwich</span><span class="d"></span><span class="p"><small>₹</small>119</span></li>
+      <li class="it" data-n="paneer cheese sandwich"><span class="n">Paneer Cheese Sandwich</span><span class="d"></span><span class="p"><small>₹</small>129</span></li>
+      <li class="it" data-n="htl pizza sandwich"><span class="n">HTL Pizza Sandwich</span><span class="d"></span><span class="p"><small>₹</small>139</span></li>
+      <li class="it" data-n="htl veg club sandwich"><span class="n">HTL Veg Club Sandwich</span><span class="d"></span><span class="p"><small>₹</small>159</span></li>
+    </ul></section>
+    <section class="cat" id="c-maggi" data-t="maggi maggie noodles"><header><span class="em" aria-hidden="true">🍜</span><div><h2>Maggi</h2></div></header><ul>
+      <li class="it" data-n="classic butter maggi"><span class="n">Classic Butter Maggi</span><span class="d"></span><span class="p"><small>₹</small>59</span></li>
+      <li class="it" data-n="htl masala maggi"><span class="n">HTL Masala Maggi</span><span class="d"></span><span class="p"><small>₹</small>69</span></li>
+      <li class="it" data-n="spicy schezwan maggi"><span class="n">Spicy Schezwan Maggi</span><span class="d"></span><span class="p"><small>₹</small>79</span></li>
+      <li class="it" data-n="vegetable maggi"><span class="n">Vegetable Maggi</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+      <li class="it" data-n="masala cheese maggi"><span class="n">Masala Cheese Maggi</span><span class="d"></span><span class="p"><small>₹</small>99</span></li>
+      <li class="it" data-n="veg cheese maggi"><span class="n">Veg Cheese Maggi</span><span class="d"></span><span class="p"><small>₹</small>109</span></li>
+      <li class="it" data-n="chilli cheese maggi"><span class="n">Chilli Cheese Maggi</span><span class="d"></span><span class="p"><small>₹</small>109</span></li>
+      <li class="it" data-n="cheese corn maggi"><span class="n">Cheese Corn Maggi</span><span class="d"></span><span class="p"><small>₹</small>119</span></li>
+      <li class="it" data-n="tandoori cheese paneer maggi"><span class="n">Tandoori Cheese Paneer Maggi</span><span class="d"></span><span class="p"><small>₹</small>129</span></li>
+    </ul></section>
+    <section class="cat" id="c-appe" data-t="appe"><header><span class="em" aria-hidden="true">🧆</span><div><h2>Appe</h2></div></header><ul>
+      <li class="it" data-n="butter veg appe"><span class="n">Butter Veg Appe</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+      <li class="it" data-n="butter veg cheese appe"><span class="n">Butter Veg Cheese Appe</span><span class="d"></span><span class="p"><small>₹</small>99</span></li>
+      <li class="it" data-n="butter paneer appe"><span class="n">Butter Paneer Appe</span><span class="d"></span><span class="p"><small>₹</small>99</span></li>
+      <li class="it" data-n="cheese corn appe"><span class="n">Cheese Corn Appe</span><span class="d"></span><span class="p"><small>₹</small>99</span></li>
+    </ul></section>
+    <section class="cat" id="c-pasta" data-t="pasta"><header><span class="em" aria-hidden="true">🍝</span><div><h2>Pasta</h2></div></header><ul>
+      <li class="it" data-n="alfredo white sauce pasta"><span class="n">Alfredo White Sauce Pasta</span><span class="d"></span><span class="p"><small>₹</small>139</span></li>
+      <li class="it" data-n="red sauce pasta"><span class="n">Red Sauce Pasta</span><span class="d"></span><span class="p"><small>₹</small>119</span></li>
+    </ul></section>
+    <section class="cat" id="c-fries" data-t="fries"><header><span class="em" aria-hidden="true">🍟</span><div><h2>Fries</h2></div></header><ul>
+      <li class="it" data-n="salted fries"><span class="n">Salted Fries</span><span class="d"></span><span class="p"><small>₹</small>69</span></li>
+      <li class="it" data-n="htl masala fries"><span class="n">HTL Masala Fries</span><span class="d"></span><span class="p"><small>₹</small>79</span></li>
+      <li class="it" data-n="peri peri fries"><span class="n">Peri Peri Fries</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+      <li class="it" data-n="cheese loaded fries"><span class="n">Cheese Loaded Fries</span><span class="d"></span><span class="p"><small>₹</small>119</span></li>
+    </ul></section>
+    <section class="cat" id="c-corn" data-t="corn sweet corn"><header><span class="em" aria-hidden="true">🌽</span><div><h2>Corn</h2></div></header><ul>
+      <li class="it" data-n="butter sweet corn"><span class="n">Butter Sweet Corn</span><span class="d"></span><span class="p"><small>₹</small>69</span></li>
+      <li class="it" data-n="butter masala corn"><span class="n">Butter Masala Corn</span><span class="d"></span><span class="p"><small>₹</small>79</span></li>
+      <li class="it" data-n="butter peri peri corn"><span class="n">Butter Peri Peri Corn</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+      <li class="it" data-n="cheese corn"><span class="n">Cheese Corn</span><span class="d"></span><span class="p"><small>₹</small>99</span></li>
+    </ul></section>
+    <section class="cat" id="c-chat-special" data-t="chat chaat special"><header><span class="em" aria-hidden="true">🥣</span><div><h2>Chat Special</h2></div></header><ul>
+      <li class="it" data-n="corn chat"><span class="n">Corn Chat</span><span class="d"></span><span class="p"><small>₹</small>69</span></li>
+      <li class="it" data-n="peanut chat"><span class="n">Peanut Chat</span><span class="d"></span><span class="p"><small>₹</small>89</span></li>
+    </ul></section>
     <section class="cat" id="c-chai" data-t="chai / tea">
       <header><span class="em" aria-hidden="true">☕</span><div><h2>CHAI / TEA</h2></div></header>
       <ul>
@@ -233,28 +283,32 @@ footer .fine{margin-top:12px;font-size:.8rem;opacity:.7}
 </footer>
 <script>
 (function(){
-var q=document.getElementById('q'),empty=document.getElementById('empty'),chips=document.getElementById('chips');
-var secs=[].slice.call(document.querySelectorAll('.cat'));
-q.addEventListener('input',function(){
-  var f=q.value.trim().toLowerCase(),shown=0;
-  secs.forEach(function(s){
-    var catMatch=f&&s.getAttribute('data-t').indexOf(f)>-1,any=false;
-    [].forEach.call(s.querySelectorAll('.it'),function(li){
-      var m=!f||catMatch||li.getAttribute('data-n').indexOf(f)>-1;
-      li.hidden=!m;if(m)any=true;
+window.bindMenuSearch=function(){
+  var q=document.getElementById('q'),empty=document.getElementById('empty'),chips=document.getElementById('chips');
+  var secs=[].slice.call(document.querySelectorAll('.cat'));
+  q.oninput=function(){
+    var f=q.value.trim().toLowerCase(),shown=0;
+    secs.forEach(function(s){
+      var catMatch=f&&s.getAttribute('data-t').indexOf(f)>-1,any=false;
+      [].forEach.call(s.querySelectorAll('.it'),function(li){
+        var m=!f||catMatch||li.getAttribute('data-n').indexOf(f)>-1;
+        li.hidden=!m;if(m)any=true;
+      });
+      s.hidden=!any;if(any)shown++;
     });
-    s.hidden=!any;if(any)shown++;
-  });
-  empty.style.display=shown?'none':'block';
-  chips.style.display=f?'none':'flex';
-});
-if('IntersectionObserver' in window){
-  var on=function(id){[].forEach.call(chips.children,function(c){c.classList.toggle('on',c.getAttribute('data-id')===id)})};
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(e.target.id)})},{rootMargin:'-30% 0px -60% 0px'});
-  secs.forEach(function(s){io.observe(s)});
-}
+    empty.style.display=shown?'none':'block';
+    chips.style.display=f?'none':'flex';
+  };
+  if('IntersectionObserver' in window){
+    var on=function(id){[].forEach.call(chips.children,function(c){c.classList.toggle('on',c.getAttribute('data-id')===id)})};
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)on(e.target.id)})},{rootMargin:'-30% 0px -60% 0px'});
+    secs.forEach(function(s){io.observe(s)});
+  }
+};
+window.bindMenuSearch();
 })();
 </script>
+<script src="/c/htlcafe/menu-editor.js" defer></script>
 <script src="/cafe-menu-cart.js" defer></script>
 <script src="/cafe-menu-ai.js" defer></script>
 <script src="/cafe-ads.js" defer></script>

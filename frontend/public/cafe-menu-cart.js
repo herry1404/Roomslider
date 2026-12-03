@@ -122,24 +122,28 @@
     entry.actions.appendChild(stepper);
   }
 
-  document.querySelectorAll(".cat .it").forEach(function (row) {
-    var nameElement = row.querySelector(".n");
-    var priceElement = row.querySelector(".p");
-    if (!nameElement || !priceElement) return;
+  window.bindCafeMenuCart = function () {
+    itemRows = [];
+    document.querySelectorAll(".cat .it").forEach(function (row) {
+      var nameElement = row.querySelector(".n");
+      var priceElement = row.querySelector(".p");
+      if (!nameElement || !priceElement) return;
 
-    var amount = priceElement.textContent.replace(/,/g, "").match(/\d+(?:\.\d+)?/);
-    if (!amount) return;
-    var name = nameElement.textContent.trim();
-    var controls = document.createElement("span");
-    controls.className = "item-controls";
-    var actions = document.createElement("span");
-    actions.className = "item-actions";
-    controls.appendChild(actions);
-    var entry = { name: name, choice: { price: Number(amount[0]), size: "" }, actions: actions };
-    itemRows.push(entry);
-    renderItemControls(entry);
-    row.appendChild(controls);
-  });
+      var amount = priceElement.textContent.replace(/,/g, "").match(/\d+(?:\.\d+)?/);
+      if (!amount) return;
+      var name = nameElement.textContent.trim();
+      var controls = document.createElement("span");
+      controls.className = "item-controls";
+      var actions = document.createElement("span");
+      actions.className = "item-actions";
+      controls.appendChild(actions);
+      var entry = { name: name, choice: { price: Number(amount[0]), size: "" }, actions: actions };
+      itemRows.push(entry);
+      renderItemControls(entry);
+      row.appendChild(controls);
+    });
+  };
+  window.bindCafeMenuCart();
 
   toggle.addEventListener("click", function () {
     panel.hidden = !panel.hidden;

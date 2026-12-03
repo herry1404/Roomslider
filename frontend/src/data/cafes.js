@@ -10,13 +10,13 @@ const cafes = [
   },
   {
     id: "htl-cafe",
-    name: "HTL Cafe",
+    name: "HTL CAFE",
     area: "Indrapuri",
     address: "Sachi Point, 57 C, near SBI ATM, Indrapuri Colony, Bhanwar Kuwa",
     latitude: 22.6902634,
     longitude: 75.8668124,
     menuUrl: "https://roomslider.in/cafe/indrapuri/htl-cafe",
-    tagline: "Adda of Love, Laughs & Memories",
+    tagline: "Hum Tum aur Lamhe",
   },
   {
     id: "wowpav",
